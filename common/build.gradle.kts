@@ -61,7 +61,7 @@ kotlin {
                 api("io.coil-kt:coil-gif:2.4.0")
                 api("com.google.accompanist:accompanist-flowlayout:0.28.0")
                 api("com.google.accompanist:accompanist-navigation-material:0.30.1")
-                api("androidx.navigation:navigation-compose:2.6.0")
+                api("androidx.navigation:navigation-compose:2.10.2")
                 api("com.fragula2:fragula-compose:2.8")
 
                 val markwonVersion = "4.6.2"
